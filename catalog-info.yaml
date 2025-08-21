@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: go-dsepouzv-gitops
+  description: This is GitOps manifest for go-dsepouzv   
+  links:
+    - url: https://www.redhat.com/en/solutions/trusted-software-supply-chain
+      title: Trusted Secure Supply Chain 
+      icon: dashboard
+      type: admin-dashboard
+  annotations:    
+    argocd/app-selector: tssc/gitops=go-dsepouzv
+    backstage.io/kubernetes-id: go-dsepouzv 
+    backstage.io/techdocs-ref: dir:. 
+    github.com/project-slug: chetna14manku-org/go-dsepouzv-gitops
+spec:
+  type: gitops
+  owner: user:guest 
+  lifecycle: experimental
+  dependsOn:
+    - component:go-dsepouzv
